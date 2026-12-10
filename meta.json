@@ -1,7 +1,7 @@
 {
   "$schema": "https://dl.viam.dev/module.schema.json",
   "module_id": "hackathons:palletizer-102",
-  "visibility": "private",
+  "visibility": "public",
   "url": "https://github.com/nsdub/palletizer-102",
   "description": "Packs a pallet two layers of four in the Viam palletizer simulation.",
   "markdown_link": "README.md",
