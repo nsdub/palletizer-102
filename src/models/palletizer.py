@@ -477,7 +477,6 @@ class Palletizer(Generic, EasyResource):  # noqa: F405  (Generic comes from the 
         tray leaves. With no tray-dock sensor this is just a clear.
         """
         await self.clear_boxes()
-        self.pallet = dependencies[GenericComponent.get_resource_name(PALLET)]
         self.placed = []
         await self.sequencer.do_command({"reset_cursor": True})
         if self.tray_dock is None:
